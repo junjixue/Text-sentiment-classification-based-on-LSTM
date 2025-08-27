@@ -14,9 +14,7 @@ python、pytorch
 
 #### 使用说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+model中包含数据预处理、模型构建、模型训练与测试、模型保存，test为测试函数
 
 #### 参与贡献
 
