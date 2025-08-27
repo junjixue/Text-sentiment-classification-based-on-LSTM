@@ -145,14 +145,15 @@ class DataSet(Dataset):
   DataLoader 封装
 ======================
 """
-# 加载词表
-try:
-    with open('./model/ws.pkl', 'rb') as f:
-        ws = pickle.load(f)
-        print("成功加载词表，大小:", len(ws))
-except FileNotFoundError:
-    print("警告: ws.pkl 文件未找到，正在构建词汇表...")
-    ws = build_and_save_vocab()
+# # 加载词表
+# try:
+#     with open('./model/ws.pkl', 'rb') as f:
+#         ws = pickle.load(f)
+#         print("成功加载词表，大小:", len(ws))
+# except FileNotFoundError:
+#     print("警告: ws.pkl 文件未找到，正在构建词汇表...")
+#     ws = build_and_save_vocab()
+ws = build_and_save_vocab()
 
 def collate_fn(batch):
     content, label = list(zip(*batch))
